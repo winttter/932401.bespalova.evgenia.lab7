@@ -1,8 +1,11 @@
+using System.ComponentModel.DataAnnotations;
+
 public class Review
 {
-    public int id;
-    public int product_id;
-    public int rating;
-    public string comment = "";
-    public DateTime created_at = DateTime.Now;
+    [Key]
+    public int id { get; set; }
+    public int product_id { get; set; }
+    public int rating { get; set; }
+    public string? comment { get; set; }
+    public DateTime created_at { get; set; }
 }

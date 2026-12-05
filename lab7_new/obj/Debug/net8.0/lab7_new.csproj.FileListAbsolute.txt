@@ -135,3 +135,4 @@ C:\Users\tomge\Documents\Evgeniia\TSU\web-techs\932401.bespalova.evgenia.lab7\la
 C:\Users\tomge\Documents\Evgeniia\TSU\web-techs\932401.bespalova.evgenia.lab7\lab7_new\obj\Debug\net8.0\lab7_new.pdb
 C:\Users\tomge\Documents\Evgeniia\TSU\web-techs\932401.bespalova.evgenia.lab7\lab7_new\obj\Debug\net8.0\lab7_new.genruntimeconfig.cache
 C:\Users\tomge\Documents\Evgeniia\TSU\web-techs\932401.bespalova.evgenia.lab7\lab7_new\obj\Debug\net8.0\ref\lab7_new.dll
+C:\Users\tomge\Documents\Evgeniia\TSU\web-techs\932401.bespalova.evgenia.lab7\lab7_new\obj\Debug\net8.0\lab7_new.sourcelink.json
